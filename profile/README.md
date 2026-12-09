@@ -37,8 +37,8 @@ a browser).
 
    It installs and starts Sidevoice and registers its voice tools with the agents it finds.
    `npx sidevoice uninstall` reverses it.
-2. Install the [desktop app](https://github.com/sidevoice/sidevoice-desktop#get-it) — nightly builds for now, for
-   macOS on Apple silicon, Windows and Linux; on macOS the first open needs one extra step, explained there.
+2. Install the [desktop app](https://github.com/sidevoice/sidevoice-desktop#get-it), for macOS on Apple silicon
+   (signed and notarized by Apple), Windows and Linux.
 3. Ask your agent to pair a device and enter the one-time code in the app's settings, under machines. Then ask the
    agent to join the voice call, and talk.
 
