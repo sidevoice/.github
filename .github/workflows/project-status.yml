@@ -1,6 +1,6 @@
-# Moves an issue across the Status of the organization's project (https://github.com/orgs/sidevoice/projects/1) as
-# work on it starts and its pull request goes through review. The project's own workflows cover the rest: an item
-# added lands in Backlog, a closed item goes to Done.
+# Adds every new issue to the organization's project (https://github.com/orgs/sidevoice/projects/1) in Backlog, and
+# moves it across the Status as work on it starts and its pull request goes through review. The project's own
+# workflows cover the rest: a closed item goes to Done, a reopened one back to To Do.
 #
 # Each repository calls this from its .github/workflows/project-status.yml, declared in sidevoice/infrastructure.
 # The workflow token cannot write organization projects, so it acts as the Sidevoice Projects GitHub App.
@@ -45,7 +45,10 @@ jobs:
 
           # Which Status this event asks for, and whether it may move an item back from In Review.
           back=false
+          # Backlog only fills an empty Status: an issue that arrives already placed keeps its place.
+          only_empty=false
           case "$EVENT/$ACTION" in
+            issues/opened|issues/reopened|issues/transferred) target="Backlog"; only_empty=true ;;
             issues/assigned) target="In Progress" ;;
             pull_request/opened|pull_request/reopened)
               if [ "$PR_DRAFT" = true ]; then target="In Progress"; else target="In Review"; fi ;;
@@ -85,6 +88,7 @@ jobs:
             current=$(jq -r '.fieldValueByName.name // ""' <<<"$item")
 
             # Never move what is finished, never repeat a move, and only go back from In Review when asked to.
+            [ "$only_empty" = true ] && [ -n "$current" ] && continue
             case "$current" in
               Done|"$target") continue ;;
               "In Review") [ "$back" = true ] || continue ;;
