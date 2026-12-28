@@ -2,20 +2,20 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme-header-on-dark.svg">
-    <img alt="Sidevoice — Give your coding agent a voice. Keep the conversation." src="assets/readme-header.svg" width="750">
+    <img alt="Sidevoice — Give your AI agent a voice. Keep the conversation." src="assets/readme-header.svg" width="750">
   </picture>
 </p>
 
 <h3 align="center">Less reading. More thinking.</h3>
 
 <p align="center">
-  Sidevoice turns the conversation you already have with your coding agent into a voice call.
+  Sidevoice turns the conversation you already have with your AI agent into a voice call.
   The agent keeps its context and keeps writing as usual; it also speaks its replies, and you answer by voice
   and can interrupt it — from the sofa, not only at your desk.
 </p>
 
 <p align="center">
-  <b>Beta</b> · Works with Claude Code and Codex; Cursor experimentally · Open source (Apache&#8209;2.0)
+  <b>Beta</b> · Works with Claude Code, Codex, Grok Build, GitHub Copilot, OpenCode and OpenClaw · Open source (Apache&#8209;2.0)
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 ## Get started
 
-Your **machine** is the computer where your coding agents run; a **device** is what you call from (the desktop app,
+Your **machine** is the computer where your agents run; a **device** is what you call from (the desktop app,
 a browser).
 
 1. On your machine (macOS on Apple silicon, or Linux x64/arm64 with glibc 2.28+), with Node.js 18+:
