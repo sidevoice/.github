@@ -31,28 +31,34 @@
 
 ## Get started
 
-Your **machine** is the computer where your agents run; a **device** is what you call from (the desktop app,
-a browser).
+On the computer where your AI agents run:
 
-1. On your machine (macOS on Apple silicon, Windows x64, or Linux x64/arm64 with glibc 2.28+), with Node.js 18+:
+1. [Download the app](https://sidevoice.ai/#install) and open it. It runs on macOS with Apple silicon (signed and
+   notarized by Apple), Windows x64 and Linux x64. There is no phone app in a release yet.
+2. When it asks where you use your agents, choose **This computer**, then **Prepare this computer**. You do not need
+   to install Node.js or type any command.
+3. Connect the agents you use, then ask your agent to join the voice call, and talk. Some agents need a restart or a
+   new conversation first.
 
-   ```sh
-   npx sidevoice install
-   ```
+**Are your agents on another computer or a server, or do you not want the app on theirs?** Run this there instead. It
+needs Node.js 18 or newer, on macOS with Apple silicon, Windows x64, or Linux x64/arm64 with glibc 2.28 or newer:
 
-   It installs and starts Sidevoice and lists the agents it finds; you choose which ones to connect.
-   `npx sidevoice uninstall` reverses it.
-2. Install the [desktop app](https://github.com/sidevoice/sidevoice-desktop#get-it), for macOS on Apple silicon
-   (signed and notarized by Apple), Windows x64 and Linux x64. There is no phone app in a release yet.
-3. Ask your agent to pair a device and enter the one-time code in the app's settings, under machines. Then ask the
-   agent to join the voice call, and talk.
+```sh
+npx sidevoice install
+npx sidevoice pair-device
+```
+
+The first command lists the agents it finds, and you choose which ones to connect. The second prints a one-time code:
+in the app on your own computer, choose **Another machine** and enter it. `npx sidevoice uninstall` reverses the
+install.
 
 ## Repositories
 
 **What you install**
 
-- [**sidevoice-connector**](https://github.com/sidevoice/sidevoice-connector) — install this on your machine (npm:
-  `sidevoice`): your agents' voice tools (an MCP server), and what installs and runs sidevoice-core.
+- [**sidevoice-connector**](https://github.com/sidevoice/sidevoice-connector) — runs next to your agents (npm:
+  `sidevoice`; the app installs it for you on its own computer): their voice tools (an MCP server), and what installs
+  and runs sidevoice-core.
 - [**sidevoice-desktop**](https://github.com/sidevoice/sidevoice-desktop) — the app you call from, for macOS on
   Apple silicon, Windows x64 and Linux x64.
 
