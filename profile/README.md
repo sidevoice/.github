@@ -34,7 +34,7 @@
 On the computer where your AI agents run:
 
 1. [Download the app](https://sidevoice.ai/#install) and open it. It runs on macOS with Apple silicon (signed and
-   notarized by Apple), Windows x64 and Linux x64. There is no phone app in a release yet.
+   notarized by Apple), Windows x64 and Linux x64 (Windows and Linux support is in beta). There is no phone app in a release yet.
 2. When it asks where you use your agents, choose **This computer**, then **Prepare this computer**. You do not need
    to install Node.js or type any command.
 3. Connect the agents you use, then ask your agent to join the voice call, and talk. Some agents need a restart or a
