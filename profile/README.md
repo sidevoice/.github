@@ -9,7 +9,7 @@
 <h3 align="center">Less reading. More thinking.</h3>
 
 <p align="center">
-  Talk to your AI agents instead of reading them. Open source, local-first voice for AI agents.
+  A free, open source app for talking with the AI agents you already use.
 </p>
 
 <p align="center">
@@ -69,12 +69,13 @@ a browser).
 
 ## Where your voice goes
 
-- Your device talks to your machine directly. A pairing code carries the machine's private network addresses, so
-  the desktop app can pair over your private network with plain HTTP, which is not encrypted; a page served to a
-  browser needs the machine over HTTPS. Reaching it from outside your network needs a relay, still being built.
+- Your device talks to your machine directly. On your private network, the pairing code carries the machine's
+  addresses, and the desktop app asks before it connects without encryption. A page served over HTTPS can only reach
+  a machine that is on HTTPS too. From outside your network, you need an HTTPS address of your own for the machine
+  (a reverse proxy, say); a relay that does this for you is still being built.
 - Transcription and speech can run locally — in the browser or in the desktop app — so your audio stays on your own
-  devices. Or use your own key with a provider (ElevenLabs or OpenAI for transcription, ElevenLabs for the voice); it
-  is kept on the device you call from.
+  devices. Or use your own key with a provider (ElevenLabs or OpenAI for transcription, ElevenLabs for the voice); the
+  key is kept on the device you call from: in the system's keychain by the app, unencrypted by a browser.
 
 ## Contributing
 
