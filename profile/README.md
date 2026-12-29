@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <b>Beta</b> · Works with Claude Code, Codex, Grok Build, GitHub Copilot, OpenCode 2 and OpenClaw · Open source (Apache&#8209;2.0)
+  Works with Claude Code, Codex, Grok Build, GitHub Copilot, OpenCode 2 and OpenClaw · Open source (Apache&#8209;2.0)
 </p>
 
 <p align="center">
